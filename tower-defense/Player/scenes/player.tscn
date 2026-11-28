@@ -2,8 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cda1sxg74hsc0" path="res://Player/scripts/player.gd" id="1_rljm8"]
 [ext_resource type="Script" uid="uid://duxata6igqdx1" path="res://Player/scripts/gun.gd" id="2_wmpps"]
-
-[sub_resource type="CanvasTexture" id="CanvasTexture_862pr"]
+[ext_resource type="Texture2D" uid="uid://2lt5ccb1h0xb" path="res://Utility/assets/[GMTK]robot.png" id="2_xr54b"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_clypn"]
 size = Vector2(22.5, 42)
@@ -14,9 +13,10 @@ size = Vector2(22.5, 42)
 script = ExtResource("1_rljm8")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2058955419]
-self_modulate = Color(0.21399003, 0.5606272, 0.45749122, 1)
-scale = Vector2(22.5, 42)
-texture = SubResource("CanvasTexture_862pr")
+scale = Vector2(3.16, 3.16)
+texture = ExtResource("2_xr54b")
+region_enabled = true
+region_rect = Rect2(0, 0, 16.148363, 16)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1776671889]
 shape = SubResource("RectangleShape2D_clypn")
