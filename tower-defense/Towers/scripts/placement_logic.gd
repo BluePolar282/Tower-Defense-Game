@@ -28,11 +28,15 @@ func _process(delta: float) -> void:
 	
 func _input(event: InputEvent) -> void:
 	if Input.is_action_just_pressed("Interact") and on_platform and not obstructed:
-		tower_sprite.visible = true
-		placement_sprite.visible = false
-		tower.placed = true
-		is_placed = true
-		tower_placed.emit()
+		if Globals.money >= tower.cost:
+			tower_sprite.visible = true
+			placement_sprite.visible = false
+			tower.placed = true
+			is_placed = true
+			tower_placed.emit()
+			self.process_mode = Node.PROCESS_MODE_DISABLED
+		else: 
+			print("Not enough money")
 
 #Make sure tile is free
 
