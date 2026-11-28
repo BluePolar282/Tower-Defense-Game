@@ -6,6 +6,7 @@ var SPEED = randf_range(95, 125)
 var velocity: Vector2
 var health :float= 3.0
 var is_in_aoe_range := false
+var killed := false
 signal damaged
 
 func _ready() -> void:
@@ -23,4 +24,6 @@ func _on_damaged() -> void:
 
 func die():
 	Globals.enemy_count -= 1
+	if killed:
+		Globals.money += 5
 	queue_free()

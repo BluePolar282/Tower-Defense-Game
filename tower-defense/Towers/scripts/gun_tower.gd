@@ -5,6 +5,7 @@ var bullet = preload("res://Player/scenes/bullet.tscn")
 @onready var turret: Sprite2D = $TowerSprite/turret
 @onready var parent: Node = $".."
 
+var cost := 10
 var placed := false
 var enemy_found := false
 var in_range : int
@@ -53,6 +54,7 @@ func shoot():
 
 func _on_placement_logic_tower_placed() -> void:
 	$CollisionShape2D.disabled = false
+	Globals.money -= cost
 	parent.resetTower.emit()
 
 

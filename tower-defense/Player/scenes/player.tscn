@@ -35,6 +35,6 @@ offset = Vector2(0.505, 0)
 script = ExtResource("2_wmpps")
 
 [node name="CooldownTimer" type="Timer" parent="gun" unique_id=260920899]
-wait_time = 0.5
+wait_time = 0.3
 
 [connection signal="timeout" from="gun/CooldownTimer" to="gun" method="_on_cooldown_timer_timeout"]
