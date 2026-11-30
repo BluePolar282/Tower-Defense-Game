@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dcru7mkl6i7ex"]
 
+[ext_resource type="PackedScene" uid="uid://dkujvqed2p6kh" path="res://Stages/scenes/shop_door.tscn" id="1_lmn77"]
 [ext_resource type="PackedScene" uid="uid://bekc1ygsst17" path="res://Player/scenes/player.tscn" id="2_on0om"]
 [ext_resource type="PackedScene" uid="uid://c8jjxg8x4frss" path="res://Towers/scenes/core_tower.tscn" id="2_v7ar1"]
 [ext_resource type="PackedScene" uid="uid://dm240nvy1lx21" path="res://Enemies/scenes/minion_spawner.tscn" id="3_on0om"]
@@ -11,6 +12,9 @@
 font_size = 51
 
 [node name="Stage 0" type="Node" unique_id=557239229]
+
+[node name="ShopDoor" parent="." unique_id=535461122 instance=ExtResource("1_lmn77")]
+position = Vector2(-108, -478)
 
 [node name="PlatformContainer" type="Node2D" parent="." unique_id=2009439285]
 
@@ -40,9 +44,6 @@ position = Vector2(0, 700)
 
 [node name="Minion Spawner3" parent="Spawners" unique_id=1342197286 instance=ExtResource("3_on0om")]
 position = Vector2(-800, 0)
-
-[node name="Minion Spawner4" parent="Spawners" unique_id=110062977 instance=ExtResource("3_on0om")]
-position = Vector2(0, -800)
 
 [node name="TowersContainer" parent="." unique_id=869733067 instance=ExtResource("4_aa730")]
 

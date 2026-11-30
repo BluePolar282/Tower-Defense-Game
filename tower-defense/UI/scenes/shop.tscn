@@ -1,0 +1,429 @@
+[gd_scene format=3 uid="uid://clnjqjeh8euih"]
+
+[ext_resource type="Script" uid="uid://dcx4mrqnw8d0" path="res://UI/scripts/shop.gd" id="1_l78ks"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_s8xio"]
+
+[node name="Shop" type="Control" unique_id=1311614851]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l78ks")
+
+[node name="MoneyLabel" type="Label" parent="." unique_id=752835684]
+layout_mode = 1
+offset_left = 37.0
+offset_right = 183.0
+offset_bottom = 74.0
+theme_override_font_sizes/font_size = 54
+text = "SHOP"
+
+[node name="LeaveButton" type="Button" parent="." unique_id=2066264974]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -66.0
+offset_top = -87.0
+offset_right = -13.0
+offset_bottom = -56.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(2.355, 2.355)
+text = "Leave"
+
+[node name="Tower Shop" type="TextureRect" parent="." unique_id=1807589136]
+self_modulate = Color(0.84705883, 0.48235294, 0.32156864, 0.5254902)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 122.0
+offset_top = -227.5
+offset_right = 457.0
+offset_bottom = 227.5
+grow_vertical = 2
+texture = SubResource("CanvasTexture_s8xio")
+
+[node name="Label" type="Label" parent="Tower Shop" unique_id=702456491]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -32.5
+offset_right = 32.5
+offset_bottom = 23.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 32
+text = "TOWERS"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Tower Shop" unique_id=1367576467]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.096
+anchor_right = 1.0
+anchor_bottom = 0.096
+offset_top = -0.1800003
+offset_right = -2.0
+offset_bottom = 326.82
+
+[node name="Common" type="HBoxContainer" parent="Tower Shop/VBoxContainer" unique_id=2096019158]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Tower Shop/VBoxContainer/Common" unique_id=89237679]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button2" type="Button" parent="Tower Shop/VBoxContainer/Common" unique_id=169781442]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button3" type="Button" parent="Tower Shop/VBoxContainer/Common" unique_id=48929964]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button4" type="Button" parent="Tower Shop/VBoxContainer/Common" unique_id=1315827782]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button5" type="Button" parent="Tower Shop/VBoxContainer/Common" unique_id=192229032]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Uncommon" type="HBoxContainer" parent="Tower Shop/VBoxContainer" unique_id=100528108]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Tower Shop/VBoxContainer/Uncommon" unique_id=482792754]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button2" type="Button" parent="Tower Shop/VBoxContainer/Uncommon" unique_id=2029973199]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button3" type="Button" parent="Tower Shop/VBoxContainer/Uncommon" unique_id=741810443]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button4" type="Button" parent="Tower Shop/VBoxContainer/Uncommon" unique_id=2012048271]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button5" type="Button" parent="Tower Shop/VBoxContainer/Uncommon" unique_id=1027513847]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Rare" type="HBoxContainer" parent="Tower Shop/VBoxContainer" unique_id=1424755329]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Tower Shop/VBoxContainer/Rare" unique_id=2137332072]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button2" type="Button" parent="Tower Shop/VBoxContainer/Rare" unique_id=314840874]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button3" type="Button" parent="Tower Shop/VBoxContainer/Rare" unique_id=1167684241]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button4" type="Button" parent="Tower Shop/VBoxContainer/Rare" unique_id=179530144]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button5" type="Button" parent="Tower Shop/VBoxContainer/Rare" unique_id=791875072]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Epic" type="HBoxContainer" parent="Tower Shop/VBoxContainer" unique_id=196224547]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Tower Shop/VBoxContainer/Epic" unique_id=2136494785]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button2" type="Button" parent="Tower Shop/VBoxContainer/Epic" unique_id=207142161]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button3" type="Button" parent="Tower Shop/VBoxContainer/Epic" unique_id=235025713]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button4" type="Button" parent="Tower Shop/VBoxContainer/Epic" unique_id=1887034362]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button5" type="Button" parent="Tower Shop/VBoxContainer/Epic" unique_id=1046278010]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Legendary" type="HBoxContainer" parent="Tower Shop/VBoxContainer" unique_id=172072286]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Tower Shop/VBoxContainer/Legendary" unique_id=1787223205]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button2" type="Button" parent="Tower Shop/VBoxContainer/Legendary" unique_id=2004304327]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button3" type="Button" parent="Tower Shop/VBoxContainer/Legendary" unique_id=773079774]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button4" type="Button" parent="Tower Shop/VBoxContainer/Legendary" unique_id=466437096]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button5" type="Button" parent="Tower Shop/VBoxContainer/Legendary" unique_id=652401582]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Label2" type="Label" parent="Tower Shop" unique_id=492598191]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -119.5
+offset_right = 145.0
+offset_bottom = -70.5
+grow_vertical = 0
+text = "Description:
+Tower that shoots"
+
+[node name="Ability Shop" type="TextureRect" parent="." unique_id=196760730]
+self_modulate = Color(0.84705883, 0.48235294, 0.32156864, 0.5254902)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -465.0
+offset_top = -227.5
+offset_right = -130.0
+offset_bottom = 227.5
+grow_horizontal = 0
+grow_vertical = 2
+texture = SubResource("CanvasTexture_s8xio")
+
+[node name="Label" type="Label" parent="Ability Shop" unique_id=1335345734]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -32.5
+offset_right = 32.5
+offset_bottom = 23.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 32
+text = "ABILITIES"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Ability Shop" unique_id=784386983]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.096
+anchor_right = 1.0
+anchor_bottom = 0.096
+offset_top = -0.1800003
+offset_right = -2.0
+offset_bottom = 326.82
+
+[node name="Common" type="HBoxContainer" parent="Ability Shop/VBoxContainer" unique_id=202720791]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Ability Shop/VBoxContainer/Common" unique_id=1583628104]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button2" type="Button" parent="Ability Shop/VBoxContainer/Common" unique_id=2028933091]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button3" type="Button" parent="Ability Shop/VBoxContainer/Common" unique_id=1834409659]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button4" type="Button" parent="Ability Shop/VBoxContainer/Common" unique_id=570395681]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button5" type="Button" parent="Ability Shop/VBoxContainer/Common" unique_id=1054728901]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Uncommon" type="HBoxContainer" parent="Ability Shop/VBoxContainer" unique_id=1716093683]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Ability Shop/VBoxContainer/Uncommon" unique_id=1376289793]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button2" type="Button" parent="Ability Shop/VBoxContainer/Uncommon" unique_id=948813926]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button3" type="Button" parent="Ability Shop/VBoxContainer/Uncommon" unique_id=1907689141]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button4" type="Button" parent="Ability Shop/VBoxContainer/Uncommon" unique_id=1041577889]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button5" type="Button" parent="Ability Shop/VBoxContainer/Uncommon" unique_id=349559189]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Rare" type="HBoxContainer" parent="Ability Shop/VBoxContainer" unique_id=903655341]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Ability Shop/VBoxContainer/Rare" unique_id=991064181]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button2" type="Button" parent="Ability Shop/VBoxContainer/Rare" unique_id=885802352]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button3" type="Button" parent="Ability Shop/VBoxContainer/Rare" unique_id=780037226]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button4" type="Button" parent="Ability Shop/VBoxContainer/Rare" unique_id=2022885371]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button5" type="Button" parent="Ability Shop/VBoxContainer/Rare" unique_id=1366804241]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Epic" type="HBoxContainer" parent="Ability Shop/VBoxContainer" unique_id=1471463996]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Ability Shop/VBoxContainer/Epic" unique_id=835137362]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button2" type="Button" parent="Ability Shop/VBoxContainer/Epic" unique_id=945242656]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button3" type="Button" parent="Ability Shop/VBoxContainer/Epic" unique_id=1552560800]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button4" type="Button" parent="Ability Shop/VBoxContainer/Epic" unique_id=1102384921]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button5" type="Button" parent="Ability Shop/VBoxContainer/Epic" unique_id=1111045695]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Legendary" type="HBoxContainer" parent="Ability Shop/VBoxContainer" unique_id=1519626284]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="Ability Shop/VBoxContainer/Legendary" unique_id=1398213679]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button2" type="Button" parent="Ability Shop/VBoxContainer/Legendary" unique_id=960862100]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button3" type="Button" parent="Ability Shop/VBoxContainer/Legendary" unique_id=470004014]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button4" type="Button" parent="Ability Shop/VBoxContainer/Legendary" unique_id=1028155254]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Button5" type="Button" parent="Ability Shop/VBoxContainer/Legendary" unique_id=1584421803]
+layout_mode = 2
+text = "Gun
+Tower"
+
+[node name="Label2" type="Label" parent="Ability Shop" unique_id=1082600899]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -119.5
+offset_right = 145.0
+offset_bottom = -70.5
+grow_vertical = 0
+text = "Description:
+Tower that shoots"
+
+[connection signal="pressed" from="LeaveButton" to="." method="_on_leave_button_pressed"]

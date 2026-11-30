@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dkujvqed2p6kh"]
+
+[ext_resource type="Script" uid="uid://dkq17guyjm0cj" path="res://Stages/scenes/shop_door.gd" id="1_cofxh"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_fbsom"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s8xio"]
+size = Vector2(214, 66)
+
+[node name="ShopDoor" type="Area2D" unique_id=535461122]
+script = ExtResource("1_cofxh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1599635527]
+self_modulate = Color(0.2231029, 0.2231029, 0.22310287, 1)
+position = Vector2(107.75, 33.25)
+scale = Vector2(216.5, 67.5)
+texture = SubResource("CanvasTexture_fbsom")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1742462411]
+position = Vector2(108, 32)
+shape = SubResource("RectangleShape2D_s8xio")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
