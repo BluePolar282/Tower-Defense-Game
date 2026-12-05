@@ -8,22 +8,27 @@ var minion1_scene = preload("res://Enemies/scenes/minion_1.tscn")
 
 @onready var spawn_chance := 0
 @export var spawn_radius := 128.0
+signal activated
 var wave_spawning := false
 var can_clear := false
 
 
 func _ready() -> void:
-	wave_break_timer.start()
+	activated.connect(activate)
 
 func _process(delta: float) -> void:
-	on_wave_cleared()
-	spawn_wave()
+		on_wave_cleared()
+		spawn_wave()
+		
+func activate():
+	print("yuh")
+	wave_break_timer.start()
 
 func _on_timer_timeout() -> void: #Spawns individual enemies
 	if wave_spawning:
 		spawn_enemy()
 		spawn_timer.wait_time = randf_range(0.7, 1)
-
+		
 func spawn_enemy():
 	var minion1 = minion1_scene.instantiate()
 	var angle = randf_range(0.0, TAU)
@@ -45,7 +50,9 @@ func on_wave_cleared():
 		print("wave Cleared")
 		wave_break_timer.start()
 		Globals.enemy_count = 0
+		$"..".wave_in_prog = false
 		can_clear = false
+		$"..".wave_updated.emit()
 	
 func _on_wave_break_timer_timeout() -> void:
 	wave_spawn_timer.start()

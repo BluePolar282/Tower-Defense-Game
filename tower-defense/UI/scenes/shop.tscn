@@ -21,22 +21,6 @@ offset_bottom = 74.0
 theme_override_font_sizes/font_size = 54
 text = "SHOP"
 
-[node name="LeaveButton" type="Button" parent="." unique_id=2066264974]
-layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -66.0
-offset_top = -87.0
-offset_right = -13.0
-offset_bottom = -56.0
-grow_horizontal = 2
-grow_vertical = 0
-scale = Vector2(2.355, 2.355)
-text = "Leave"
-
 [node name="Tower Shop" type="TextureRect" parent="." unique_id=1807589136]
 self_modulate = Color(0.84705883, 0.48235294, 0.32156864, 0.5254902)
 layout_mode = 1
@@ -425,5 +409,3 @@ offset_bottom = -70.5
 grow_vertical = 0
 text = "Description:
 Tower that shoots"
-
-[connection signal="pressed" from="LeaveButton" to="." method="_on_leave_button_pressed"]

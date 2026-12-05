@@ -5,8 +5,10 @@
 [ext_resource type="PackedScene" uid="uid://c8jjxg8x4frss" path="res://Towers/scenes/core_tower.tscn" id="2_v7ar1"]
 [ext_resource type="PackedScene" uid="uid://dm240nvy1lx21" path="res://Enemies/scenes/minion_spawner.tscn" id="3_on0om"]
 [ext_resource type="PackedScene" uid="uid://clwiatf6ew2sg" path="res://Utility/scenes/towers_container.tscn" id="4_aa730"]
+[ext_resource type="Script" uid="uid://cdiwyoflx3qma" path="res://Stages/scenes/spawners.gd" id="5_w3jpy"]
 [ext_resource type="PackedScene" uid="uid://blc2xv8lxvkob" path="res://Stages/scenes/placement_platformer.tscn" id="5_xuk1u"]
 [ext_resource type="Script" uid="uid://cr3thlfdifjta" path="res://UI/scripts/money_label.gd" id="6_57lx1"]
+[ext_resource type="PackedScene" uid="uid://clnjqjeh8euih" path="res://UI/scenes/shop.tscn" id="8_d8qeo"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_57lx1"]
 font_size = 51
@@ -35,6 +37,7 @@ position = Vector2(-290, 256)
 [node name="CoreTower" parent="." unique_id=1010635966 instance=ExtResource("2_v7ar1")]
 
 [node name="Spawners" type="Node2D" parent="." unique_id=452796180]
+script = ExtResource("5_w3jpy")
 
 [node name="Minion Spawner" parent="Spawners" unique_id=488351652 instance=ExtResource("3_on0om")]
 position = Vector2(800, 0)
@@ -57,3 +60,8 @@ offset_bottom = 87.0
 text = "money"
 label_settings = SubResource("LabelSettings_57lx1")
 script = ExtResource("6_57lx1")
+
+[node name="Shop" parent="CanvasLayer" unique_id=1311614851 instance=ExtResource("8_d8qeo")]
+process_mode = 4
+
+[connection signal="body_exited" from="ShopDoor" to="ShopDoor" method="_on_body_exited"]
