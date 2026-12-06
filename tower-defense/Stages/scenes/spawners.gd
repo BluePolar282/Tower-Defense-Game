@@ -2,8 +2,13 @@ extends Node2D
 
 var wave_in_prog = false
 var can_update = true
+var wave := false
 signal wave_updated
 
+func _process(delta: float) -> void:
+	if wave:
+		Globals.current_wave += 1
+		wave = false
 
 func _ready() -> void:
 	$"Minion Spawner2".activated.emit()
@@ -12,13 +17,10 @@ func _ready() -> void:
 func update_wave():
 	print(Globals.current_wave)
 	if can_update:
-		Globals.current_wave += 1
-		can_update = false
-		await get_tree().create_timer(0.5).timeout
-		can_update = true
+		wave = true
+		
+		if Globals.current_wave == 2:
+			$"Minion Spawner".activated.emit()
 	
-	if Globals.current_wave == 2:
-		$"Minion Spawner".activated.emit()
-	
-	if Globals.current_wave == 3:
-		$"Minion Spawner3".activated.emit()
+		if Globals.current_wave == 3:
+			$"Minion Spawner3".activated.emit()
